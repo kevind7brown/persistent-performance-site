@@ -123,3 +123,5 @@ footer a:hover{color:var(--chalk)}
 .faq-body p{margin:0}
 .faq-body p+p{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.faq summary::after{transition:none}}
+
+@media print{header.nav{position:absolute}body::before{display:none}}
